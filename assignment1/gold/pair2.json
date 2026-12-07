@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair2",
+  "domain": "computer science (recommender systems / collaborative filtering)",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/abs/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2005.09683"
+  },
+  "conflicting_claim": "A learned MLP-based similarity (NCF / NeuMF) outperforms the dot product of matrix factorization for collaborative filtering",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4.2 (Performance Comparison, RQ1) and Figure 4: NeuMF significantly outperforms the MF baselines eALS and BPR on MovieLens and Pinterest (average relative improvement 4.5% over eALS and 4.9% over BPR in HR@10 and NDCG@10). Section 4.4 (RQ3): deeper MLP layers improve performance. Setup in Section 4.1 and Table 1: MovieLens 1M and Pinterest, leave-one-out split, test item ranked among 100 sampled negatives.",
+  "evidence_b": "Section 3.1: re-runs the experiments on the same datasets, splits, metrics and evaluation code published by the NCF authors. Section 3.3 and Figure 2: a properly tuned dot-product MF model beats MLP and NeuMF on all datasets, metrics and embedding sizes (the only exception is pretrained NeuMF at one data point, HR on MovieLens at d = 192). Section 3.4 and Table 1: MF reaches HR@10 0.7294 on MovieLens versus 0.7093 for MLP+GMF (NeuMF) from the meta-study [8]; the NCF numbers were chosen on the test set. Section 3.3.3 discusses why the original GMF results are weaker than the MF baseline.",
+  "explanation": "Paper A reports that replacing the dot product with an MLP-based learned similarity (NeuMF) gives significant gains over matrix-factorization baselines. Paper B repeats the same experiments on the same datasets, splits and metrics, tunes the dot-product baseline properly, and finds that it beats MLP and NeuMF almost everywhere. The claimed advantage of learned similarities therefore does not hold up once the baseline is tuned correctly, and Paper B adds that the original NCF numbers were selected on the test set."
+}

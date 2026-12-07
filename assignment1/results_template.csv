@@ -1,0 +1,7 @@
+pair_id,strategy,gold_type,model_type,type_correct,claim_correct (fill in),explanation_score_1_to_5 (fill in),notes
+pair1,direct,contradictory_results,contradictory_results,TRUE,TRUE,3,
+pair1,structured,contradictory_results,definition_scope_mismatch,FALSE,TRUE,4,
+pair2,direct,replication_failure,contradictory_results,FALSE,TRUE,3,
+pair2,structured,replication_failure,methodological_disagreement,FALSE,TRUE,3,
+pair3,direct,outdated_information,contradictory_results,FALSE,TRUE,4,
+pair3,structured,outdated_information,contradictory_results,FALSE,TRUE,3,

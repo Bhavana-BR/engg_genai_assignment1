@@ -1,0 +1,18 @@
+{
+  "comparison": {
+    "paper_a": {
+      "research_question": "Does GitHub Copilot increase human productivity in software development?",
+      "method_data_population_setting": "A controlled experiment where recruited software developers implemented an HTTP server in JavaScript.",
+      "main_result": "The treatment group with access to the AI pair programmer completed the task 55.8% faster than the control group."
+    },
+    "paper_b": {
+      "research_question": "How do AI tools at the 2025 frontier affect the productivity of experienced open-source developers?",
+      "method_data_population_setting": "A randomized controlled trial with 16 experienced open-source developers completing 246 tasks in mature projects.",
+      "main_result": "Allowing AI tools actually increased completion time by 19%, slowing developers down."
+    },
+    "key_differences": "Paper A evaluates novices or general developers on a simple greenfield task (implementing an HTTP server) using GitHub Copilot, finding a 55.8% speedup. Paper B evaluates experienced open-source developers working on mature, complex codebases using advanced 2025 AI tools, finding a 19% slowdown."
+  },
+  "conflicting_claim": "AI coding assistants increase software developer productivity and reduce task completion time.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "The two studies investigate different populations, task complexities, and codebases, leading to opposing conclusions about AI-driven productivity. Paper A tests a basic task with a simple AI tool on general developers, whereas Paper B tests complex, mature open-source projects with experienced developers using advanced frontier AI tools. Consequently, the apparent conflict arises from differences in the scope of tasks, developer experience, and the nature of the software projects studied."
+}

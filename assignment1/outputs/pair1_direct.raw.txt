@@ -1,0 +1,7 @@
+{
+  "conflicting_claim": "Paper A claims that using an AI pair programmer significantly increases developer productivity by reducing task completion time, whereas Paper B claims that allowing AI tools actually decreases productivity by increasing task completion time for experienced developers.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A conducted a controlled experiment with GitHub Copilot and found that the treatment group completed a JavaScript task 55.8% faster than the control group. In contrast, Paper B conducted a randomized controlled trial with experienced developers and found that allowing early-2025 AI tools such as Cursor Pro and Claude Sonnet actually increased completion time by 19%. These direct opposing findings regarding the impact of generative AI on task completion speed represent a contradiction in results.",
+  "paper_a_summary": "A controlled experiment showing that GitHub Copilot allows developers to complete an HTTP server task 55.8% faster.",
+  "paper_b_summary": "A randomized controlled trial showing that modern AI tools like Cursor Pro and Claude 3.5/3.7 Sonnet actually slow down experienced developers by 19%."
+}

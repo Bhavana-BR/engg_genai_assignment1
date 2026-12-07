@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair3",
+  "domain": "computer science (language model scaling laws)",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, Oriol Vinyals, Laurent Sifre",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "How a fixed compute budget should be split between model size and training data: mostly into larger models trained on relatively little data (Paper A), or into model size and training tokens scaled in equal proportion (Paper B)",
+  "conflict_type": "outdated_information",
+  "evidence_a": "Abstract and Section 6 (Optimal Allocation of the Compute Budget), Section 6.1 and Figure 14: optimal model size grows as N ~ Cmin^0.73 (about 5x for each 10x of compute), batch size B ~ Cmin^0.24 and number of steps S ~ Cmin^0.03. The summary in Section 1 ('Convergence is inefficient') states that data requirements grow very slowly, D ~ C^0.27, so compute-efficient training uses very large models on a modest amount of data and stops well before convergence.",
+  "evidence_b": "Abstract and Section 1: given 10x more compute, Kaplan et al. suggest 5.5x larger models but only 1.8x more tokens, whereas the authors find model size and tokens should scale in equal proportion. Section 3, Table 2: exponents a = 0.50, 0.49 and 0.46 for model size and b = 0.50, 0.51 and 0.54 for data in Approaches 1 to 3, versus 0.73 and 0.27 for Kaplan et al. Section 2 (Related Work): Kaplan et al. use a fixed number of training tokens and learning-rate schedule for all models, which overestimates losses of models trained on less data. Section 4: Chinchilla (70B parameters, 4x more data) beats Gopher (280B) at the same compute budget, e.g. 67.5% on MMLU.",
+  "explanation": "Paper A concludes that with a larger compute budget most of it should go into bigger models, with data growing only as D ~ C^0.27. Paper B, using over 400 training runs and a learning-rate schedule matched to the number of training tokens, finds that model size and training tokens should grow equally (exponents about 0.5), so existing large models were undertrained. Paper B explains the difference mainly by Paper A's fixed training length and learning-rate schedule, and supports its claim by training Chinchilla, which outperforms the much larger Gopher at the same compute."
+}
